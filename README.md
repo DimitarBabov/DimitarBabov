@@ -17,5 +17,7 @@ small. Happy to walk through any of it on a call.
   derives a crash probability and checks it with a Monte Carlo run.
 - **[Games](https://github.com/DimitarBabov/games)**: games we build together. First one is a
   100-level tennis ball machine training game.
+- **[Servicing Stations](https://github.com/DimitarBabov/ServicingStation_sol)**: an older one, my
+  C++ solution to an ACM contest problem (minimum dominating set, NP-hard, solved by pruned search).
 
 [LinkedIn](https://www.linkedin.com/in/dimitar-babov)

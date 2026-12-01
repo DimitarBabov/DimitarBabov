@@ -20,4 +20,15 @@ small. Happy to walk through any of it on a call.
 - **[Servicing Stations](https://github.com/DimitarBabov/ServicingStation_sol)**: an older one, my
   C++ solution to an ACM contest problem (minimum dominating set, NP-hard; components, reductions, greedy bound, then exact check).
 
+## Demos
+
+- **[Weather radar visualization](https://youtu.be/PcJDwqMcSZE)**: NOAA MRMS radar data rendered
+  in 3D with GPU instancing and runtime-generated geometry, billions of data points at interactive
+  frame rates.
+- **[HBAR wallet in Unity](https://youtu.be/Rv4vpnfVIaM)**: ported Hedera's public C# SDK to run
+  inside Unity (dependencies Unity couldn't load, gRPC networking, crypto libraries, platform
+  builds) and built a wallet on top of it. A personal project, about 8 months.
+
+More on my [YouTube channel](https://www.youtube.com/@DimitarBabov).
+
 [LinkedIn](https://www.linkedin.com/in/dimitar-babov)
